@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Floppy Bird
 
-# Run and deploy your AI Studio app
+A mobile-first Floppy Bird arcade game powered by the **Matter.js** rigid-body physics engine, with live physics tuning and exportable **React Native** (`react-native-game-engine` + `matter-js`) mobile source code.
 
-This contains everything you need to run your app locally.
+## Play on GitHub Pages
 
-View your app in AI Studio: https://ai.studio/apps/3476b5b4-c7f1-4bbb-a856-797d251597c0
+This repository includes an automated GitHub Actions deployment workflow (`.github/workflows/deploy.yml`) and relative asset configuration (`base: './'` in `vite.config.ts`).
 
-## Run Locally
+To make the game playable at `https://<your-username>.github.io/<your-repo>/`:
 
-**Prerequisites:**  Node.js
+1. Push the latest changes (including `.github/workflows/deploy.yml` and `vite.config.ts`) to your GitHub repository.
+2. Open your repository on GitHub and go to **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **GitHub Actions**.
+4. Wait ~1 minute for the **Deploy Floppy Bird to GitHub Pages** workflow in the **Actions** tab to finish, then open the published URL.
 
+## Local Development
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
+```
